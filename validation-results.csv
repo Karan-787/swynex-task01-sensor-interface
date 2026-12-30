@@ -1,0 +1,5 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,rows=24 valid=24 invalid=0,rows=24 valid=24 invalid=0 over_threshold=13,PASS,T01.log
+T02,Missing or empty input,value: missing,rows=1 valid=0 invalid=1 over_threshold=0 | SAMPLE-9001: value: missing,PASS,T02.log
+T03,Constraint violation,value: outside 0 to 100 V,rows=1 valid=0 invalid=1 over_threshold=0 | SAMPLE-9002: value: outside 0 to 100 V,PASS,T03.log
+T04,Empty file,ERROR: header must be,"ERROR: header must be sample_id,timestamp,sensor,value,threshold,status",PASS,T04.log

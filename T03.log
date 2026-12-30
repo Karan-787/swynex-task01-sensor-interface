@@ -1,0 +1,4 @@
+$ python sensor.py synthetic-violation.csv synthetic-violation-checked.csv
+rows=1 valid=0 invalid=1 over_threshold=0
+SAMPLE-9002: value: outside 0 to 100 V
+exit=0

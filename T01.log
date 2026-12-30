@@ -1,0 +1,3 @@
+$ python sensor.py practice-data.csv practice-data-checked.csv
+rows=24 valid=24 invalid=0 over_threshold=13
+exit=0

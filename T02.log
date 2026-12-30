@@ -1,0 +1,4 @@
+$ python sensor.py synthetic-missing.csv synthetic-missing-checked.csv
+rows=1 valid=0 invalid=1 over_threshold=0
+SAMPLE-9001: value: missing
+exit=0

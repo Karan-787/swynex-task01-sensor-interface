@@ -1,0 +1,3 @@
+$ python sensor.py synthetic-empty.csv synthetic-empty-checked.csv
+ERROR: header must be sample_id,timestamp,sensor,value,threshold,status
+exit=1
